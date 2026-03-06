@@ -1,0 +1,25 @@
+{
+    "name": "@papillae/tests",
+    "version": "0.1.0",
+    "description": "Integration and E2E tests for Papillae payment platform",
+    "scripts": {
+        "test": "jest --verbose",
+        "test:integration": "jest --testPathPattern=integration --verbose",
+        "test:e2e": "jest --testPathPattern=e2e --verbose",
+        "test:compliance": "jest --testPathPattern=compliance --verbose",
+        "test:agents": "jest --testPathPattern=agents --verbose"
+    },
+    "dependencies": {
+        "@papillae/core": "file:../papillae-core",
+        "@papillae/fixtures": "file:../papillae-fixtures",
+        "@papillae/agents": "file:../papillae-agents"
+    },
+    "devDependencies": {
+        "@types/jest": "^29.0.0",
+        "@types/node": "^20.0.0",
+        "jest": "^29.0.0",
+        "ts-jest": "^29.0.0",
+        "typescript": "^5.3.0"
+    },
+    "license": "MIT"
+}
